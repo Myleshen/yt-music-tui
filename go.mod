@@ -11,7 +11,7 @@ require (
 	github.com/charmbracelet/x/ansi v0.11.6
 	github.com/ebitengine/purego v0.11.3
 	github.com/godbus/dbus/v5 v5.2.4
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/image v0.48.0
 )
 
